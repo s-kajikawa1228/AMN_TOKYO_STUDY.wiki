@@ -3,4 +3,5 @@
 　gem update --system 2.1.0を行い、gemのバージョンを下げる<br>
 　その後、gem install json --no-ri --no-rdocでjsonを入れる<br>
 　もっとイケてる方法がある方は追記をお願いいたします！
+
 ***
