@@ -1,1 +1,3 @@
-Welcome to the AMN_TOKYO_STUDY wiki!
+# WindowsでRails開発環境構築時にハマるワナの対処法
+* 
+***
